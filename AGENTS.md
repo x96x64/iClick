@@ -2,7 +2,7 @@
 
 ## Project Overview
 
-iClick is a macOS background agent that draws a gray ring at the pointer on every mouse click. The agent is the single Swift file `iclick.swift`, and `install.zsh` builds it and installs it as the LaunchAgent `local.iclick` in `~/Library/Application Support/iClick`. The documentation is `README.md` and `CHANGELOG.md`.
+iClick is a macOS background agent that draws a gray ring at the pointer on every mouse click. The agent is the single Swift file `iclick.swift`, and `install.zsh` builds it and installs it as the LaunchAgent `local.iclick` in `~/Library/Application Support/iClick`. The documentation is `README.md` and `CHANGELOG.md`. Rules for human contributors are in `CONTRIBUTING.md`.
 
 ## Build and Test Commands
 
