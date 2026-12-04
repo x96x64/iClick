@@ -2,6 +2,9 @@
 
 iClick draws a soft gray ring at the mouse pointer every time you click on macOS, like the click highlight in screen recordings and app demos, but all the time and in every app. It is meant for anyone who records, streams or shares their screen and wants every click to be visible without turning on a highlight in each recording tool, and for anyone who simply likes to see where a click landed.
 
+[![Attribution](https://github.com/x96x64/iClick/actions/workflows/attribution.yml/badge.svg)](https://github.com/x96x64/iClick/actions/workflows/attribution.yml)
+[![Release](https://img.shields.io/github/v/release/x96x64/iClick)](https://github.com/x96x64/iClick/releases/latest)
+[![Platform](https://img.shields.io/badge/platform-macOS-blue)](https://github.com/x96x64/iClick#requirements)
 [![License](https://img.shields.io/github/license/x96x64/iClick)](https://github.com/x96x64/iClick/blob/main/LICENSE)
 
 ## Overview
