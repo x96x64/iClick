@@ -14,7 +14,7 @@ The look is measured from the click highlight in a typical Screen Studio-style a
 
 ## Features
 
-The list below covers what iClick does and what it does not need from you or from the system.
+iClick draws a click ring everywhere on the Mac and needs no permissions.
 
 - A click ring for the left, right and other mouse buttons, on every display, Space and full-screen app.
 - Clicks always reach the app under the pointer, because the overlay windows ignore the mouse.
@@ -49,7 +49,7 @@ zsh install.zsh
 
 ## Uninstallation
 
-The `--uninstall` option stops the agent and removes the installed folder and the LaunchAgent property list. Nothing else is left behind: iClick writes no preferences, caches or logs, and it never asked for any permission, so there is nothing to revoke in System Settings. A clone of the repository, if you kept one, can be deleted like any other folder.
+The `--uninstall` option stops the agent and removes the installed folder and the LaunchAgent property list. iClick writes no preferences, caches or logs and never asked for any permission, so removal leaves nothing else behind and there is nothing to revoke in System Settings. A clone of the repository, if you kept one, can be deleted like any other folder.
 
 ```sh
 zsh ~/Library/Application\ Support/iClick/install.zsh --uninstall
