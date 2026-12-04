@@ -22,7 +22,7 @@ Follow `.editorconfig`: UTF-8, LF line endings and four-space indentation, with 
 
 ## Commit Messages
 
-Commits follow [Conventional Commits 1.0](https://www.conventionalcommits.org/en/v1.0.0/): `type(scope): subject`. Write the subject in the imperative mood, in lowercase, without a final period, in at most 72 characters. Wrap the body at 72 characters when the change is not trivial, and explain why.
+Commits follow [Conventional Commits 1.0](https://www.conventionalcommits.org/en/v1.0.0/): `type(scope): subject`. Write the subject in the imperative mood, in lowercase, without a final period, in at most 72 characters. Mark a breaking change with `!` after the type. Wrap the body at 72 characters when the change is not trivial, and explain why.
 
 Commit under your own name. Only the maintainer's own work done with Claude is committed with `Claude <noreply@anthropic.com>` as both the author and the committer; `AGENTS.md` describes that rule. The `Attribution` workflow runs `scripts/check_commit_identities.sh` on every pull request, and you can run the script locally before pushing.
 
