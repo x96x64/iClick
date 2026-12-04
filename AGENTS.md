@@ -19,7 +19,7 @@ There is no automated test suite. After a change to `iclick.swift`, build it, in
 ## Code Style
 
 - Use the standard library and the system frameworks only; do not add dependencies.
-- Follow `.editorconfig`: UTF-8, LF line endings and four-space indentation.
+- Follow `.editorconfig`: UTF-8, LF line endings and four-space indentation, with two spaces for YAML, JSON, JavaScript and TOML files.
 - Write comments and documentation in clear, formal English with ASCII quotes.
 
 ## Documentation
