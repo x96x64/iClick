@@ -29,7 +29,7 @@ iClick needs macOS and the Xcode command line tools, which provide the `swiftc` 
 
 ## Installation
 
-Clone the repository and run the install script. It builds `iclick.swift`, copies the source, the script and the binary to `~/Library/Application Support/iClick`, writes `~/Library/LaunchAgents/local.iclick.plist`, and starts the agent at once.
+Clone the repository and run the install script. It copies the source and the script to `~/Library/Application Support/iClick`, builds `iclick.swift` into a binary in that folder, writes `~/Library/LaunchAgents/local.iclick.plist`, and starts the agent at once.
 
 ```sh
 git clone https://github.com/x96x64/iClick.git
