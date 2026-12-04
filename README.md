@@ -43,7 +43,7 @@ The installed copy does not depend on the clone, which can be moved or deleted a
 
 ## Configuration
 
-The ring's size, width, color and timing are constants at the top of `iclick.swift`, in points and seconds, and each one is described by a comment next to it. To change the look, edit them in `~/Library/Application Support/iClick/iclick.swift` (or in the clone) and run the install script from that folder again. The script rebuilds the binary and restarts the agent, so the new look appears with the next click.
+The ring's size, width, color and timing are constants at the top of `iclick.swift`, in points and seconds, explained by the comments above them. To change the look, edit them in `~/Library/Application Support/iClick/iclick.swift` (or in the clone) and run the install script from that folder again. The script rebuilds the binary and restarts the agent, so the new look appears with the next click.
 
 ```sh
 cd ~/Library/Application\ Support/iClick
