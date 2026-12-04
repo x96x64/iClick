@@ -34,3 +34,5 @@ Commit under your own name. Only the maintainer's own work done with Claude is c
 4. Open a pull request against `main`. The `Attribution` check must pass.
 
 Before you commit documentation, code comments or commit messages, review the changed text with the humanizer skill, as `AGENTS.md` requires for every change. Once a version is released (tagged), its `CHANGELOG.md` section is never edited again; put corrections into the notes of a later version.
+
+Contributions are accepted under the MIT License of the project, which is in `LICENSE`.
