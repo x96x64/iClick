@@ -1,6 +1,6 @@
 # Contributing
 
-Thank you for helping with iClick. This guide describes how to build the agent, what a change must contain and how to submit it. The rules for AI coding agents and the maintainer's own workflow are in [AGENTS.md](AGENTS.md), and the two files do not contradict each other.
+Thank you for helping with iClick. This guide describes how to build the agent, what a change must contain and how to submit it. The rules for AI coding agents and the maintainer's own workflow are in [AGENTS.md](AGENTS.md).
 
 ## Development Setup
 
