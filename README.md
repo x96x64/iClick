@@ -14,7 +14,7 @@ The look is measured from the click highlight in a typical Screen Studio-style a
 
 ## Features
 
-iClick does one thing and keeps out of the way while doing it. The list below describes what it does and, just as importantly, what it does not need from you or from the system in order to work.
+The list below covers what iClick does and what it does not need from you or from the system.
 
 - A click ring for the left, right and other mouse buttons, on every display, Space and full-screen app.
 - Clicks always reach the app under the pointer, because the overlay windows ignore the mouse.
