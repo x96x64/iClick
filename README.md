@@ -17,12 +17,10 @@ The look is measured from the click highlight in a typical Screen Studio-style a
 
 ## Features
 
-iClick draws a click ring everywhere on the Mac and needs no permissions.
-
 - A click ring for the left, right and other mouse buttons, on every display, Space and full-screen app.
 - Clicks always reach the app under the pointer, because the overlay windows ignore the mouse.
 - No permissions to grant. Watching mouse clicks needs neither Accessibility nor Input Monitoring access.
-- Starts at login and stays running as the LaunchAgent `local.iclick`, with no Dock icon or menu.
+- Starts at login and stays running as the LaunchAgent `local.iclick`.
 - One Swift file built with `swiftc`, and one zsh script to install, update and remove it. No third-party dependencies.
 
 ## Requirements
