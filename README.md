@@ -31,7 +31,7 @@ iClick needs macOS and the Xcode command line tools, which provide the `swiftc` 
 
 Clone the repository and run the install script. It copies the source and the script to `~/Library/Application Support/iClick`, builds `iclick.swift` into a binary in that folder, writes `~/Library/LaunchAgents/local.iclick.plist`, and starts the agent at once.
 
-```sh
+```bash
 git clone https://github.com/x96x64/iClick.git
 cd iClick
 zsh install.zsh
@@ -52,7 +52,7 @@ zsh install.zsh
 
 The `--uninstall` option stops the agent and removes the installed folder and the LaunchAgent property list. iClick writes no preferences, caches or logs and never asked for any permission, so removal leaves nothing else behind and there is nothing to revoke in System Settings. A clone of the repository, if you kept one, can be deleted like any other folder.
 
-```sh
+```bash
 zsh ~/Library/Application\ Support/iClick/install.zsh --uninstall
 ```
 
