@@ -25,7 +25,10 @@ The look is measured from the click highlight in a typical Screen Studio-style a
 
 ## Requirements
 
-iClick needs macOS and the Xcode command line tools, which provide the `swiftc` compiler that the install script uses to build the agent on your own Mac. A full Xcode installation also works but is not required. If the command line tools are missing, `xcode-select --install` installs them. No package manager, runtime or other software is needed.
+- macOS.
+- The Xcode command line tools, which provide the `swiftc` compiler that the install script uses to build the agent on your own Mac (`xcode-select --install`). A full Xcode installation also works but is not required.
+
+No package manager, runtime or other software is needed.
 
 ## Installation
 
@@ -39,26 +42,35 @@ zsh install.zsh
 
 The installed copy does not depend on the clone, which can be moved or deleted afterwards. Running the script again rebuilds and restarts the agent, so the same command also updates an existing installation after you pull a newer version.
 
-## Configuration
-
-The ring's size, width, color and timing are constants at the top of `iclick.swift`, in points and seconds, explained by the comments above them. To change the look, edit them in `~/Library/Application Support/iClick/iclick.swift` (or in the clone) and run the install script from that folder again. The script rebuilds the binary and restarts the agent, so the new look appears with the next click.
-
-```sh
-cd ~/Library/Application\ Support/iClick
-zsh install.zsh
-```
-
-## Uninstallation
-
-The `--uninstall` option stops the agent and removes the installed folder and the LaunchAgent property list. iClick writes no preferences, caches or logs and never asked for any permission, so removal leaves nothing else behind and there is nothing to revoke in System Settings. A clone of the repository, if you kept one, can be deleted like any other folder.
+To uninstall, run the installed script with `--uninstall`. It stops the agent and removes the installed folder and the LaunchAgent property list. iClick writes no preferences, caches or logs and never asked for any permission, so removal leaves nothing else behind and there is nothing to revoke in System Settings. A clone of the repository, if you kept one, can be deleted like any other folder.
 
 ```bash
 zsh ~/Library/Application\ Support/iClick/install.zsh --uninstall
 ```
 
+## Configuration
+
+The ring's size, width, color and timing are constants at the top of `iclick.swift`, in points and seconds, explained by the comments above them. To change the look, edit them in `~/Library/Application Support/iClick/iclick.swift` (or in the clone) and run the install script from that folder again. The script rebuilds the binary and restarts the agent, so the new look appears with the next click.
+
+```bash
+cd ~/Library/Application\ Support/iClick
+zsh install.zsh
+```
+
 ## Troubleshooting
 
 The command `launchctl print gui/$(id -u)/local.iclick` shows whether the agent is running; a healthy agent reports `state = running`. If no ring appears, run the install script again, which rebuilds the binary and restarts the agent. If the build fails, check that `swiftc --version` works, and install or update the Xcode command line tools if it does not.
+
+## Development and Contributing
+
+Issues and pull requests are welcome, and [CONTRIBUTING.md](https://github.com/x96x64/iClick/blob/main/CONTRIBUTING.md) describes the build, the manual checks and the commit conventions. [AGENTS.md](https://github.com/x96x64/iClick/blob/main/AGENTS.md) records the conventions that AI coding agents and people follow when changing the code.
+
+```bash
+swiftc -O -o iclick iclick.swift
+zsh install.zsh
+```
+
+There is no automated test suite. After a change, install the agent and click on each display to check the ring. Open a bug report at <https://github.com/x96x64/iClick/issues> with your macOS version and the output of `launchctl print gui/$(id -u)/local.iclick`.
 
 ## Versioning and Changelog
 
