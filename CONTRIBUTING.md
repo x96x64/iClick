@@ -16,7 +16,11 @@ zsh install.zsh --uninstall       # stop and remove the agent
 
 ## Tests and Style
 
-There is no automated test suite. After a change to `iclick.swift`, build it, install it and click on each display to check the ring. `launchctl print "gui/$(id -u)/local.iclick"` shows whether the agent is running.
+There is no automated test suite. After a change to `iclick.swift`, build it, install it and click on each display to check the ring. This command shows whether the agent is running:
+
+```sh
+launchctl print "gui/$(id -u)/local.iclick"
+```
 
 Follow `.editorconfig`: UTF-8, LF line endings and four-space indentation, with two spaces for YAML, JSON, JavaScript and TOML files. Write comments and documentation in clear, formal English with ASCII quotes.
 
