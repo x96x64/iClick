@@ -12,6 +12,7 @@ zsh install.zsh                   # build, install and (re)start the agent
 zsh install.zsh --uninstall       # stop and remove the agent
 launchctl print "gui/$(id -u)/local.iclick"
 scripts/check_commit_identities.sh
+swift scripts/make_demo_gif.swift  # render docs/images/demo.gif, the demo in README.md
 ```
 
 There is no automated test suite. After a change to `iclick.swift`, build it, install it and click on each display to check the ring.

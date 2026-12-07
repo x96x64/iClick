@@ -7,6 +7,8 @@ iClick draws a soft gray ring at the mouse pointer every time you click on macOS
 [![Platform](https://img.shields.io/badge/platform-macOS-blue)](https://github.com/x96x64/iClick#requirements)
 [![License](https://img.shields.io/github/license/x96x64/iClick)](https://github.com/x96x64/iClick/blob/main/LICENSE)
 
+![The pointer clicks in the middle of the desktop, and a gray ring grows around it and fades out](docs/images/demo.gif)
+
 ## Overview
 
 iClick is a single Swift file that runs in the background as a launchd agent. It has no Dock icon, no menu bar item and no window of its own. It starts when you log in, restarts by itself if it ever exits, and needs no Terminal window to keep running.

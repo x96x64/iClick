@@ -28,6 +28,15 @@ launchctl print "gui/$(id -u)/local.iclick"
 Follow `.editorconfig`: UTF-8, LF line endings and four-space indentation, with two spaces for YAML, JSON, JavaScript
 and TOML files. Write comments and documentation in clear, formal English with ASCII quotes.
 
+The demo at the top of `README.md`, `docs/images/demo.gif`, is rendered by `scripts/make_demo_gif.swift` on the
+current desktop wallpaper, without the menu bar, the Dock or any window. The script keeps its own copy of the ring's
+constants, so after changing the look in `iclick.swift`, change them there too and render the GIF again. The first run
+may ask for Screen Recording permission; an image passed as an argument is used instead of the wallpaper.
+
+```sh
+swift scripts/make_demo_gif.swift
+```
+
 ## Commit Messages
 
 Commits follow [Conventional Commits 1.0](https://www.conventionalcommits.org/en/v1.0.0/): `type(scope): subject`. Write
