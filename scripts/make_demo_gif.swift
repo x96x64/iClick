@@ -27,7 +27,7 @@ let ringStartScale = 18.0 / 43
 let ringDuration = 0.27
 
 // Output size in points (and pixels) and timing in seconds.
-let width = 800
+let width = 838  // the width of the text column in a GitHub README
 let height = 500
 let frameDelay = 0.03
 let glideIn = 0.0..<0.6
