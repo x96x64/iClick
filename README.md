@@ -65,7 +65,7 @@ The command `launchctl print gui/$(id -u)/local.iclick` shows whether the agent 
 
 ## Development and Contributing
 
-Issues and pull requests are welcome, and [CONTRIBUTING.md](https://github.com/x96x64/iClick/blob/main/CONTRIBUTING.md) describes the build, the manual checks and the commit conventions. [AGENTS.md](https://github.com/x96x64/iClick/blob/main/AGENTS.md) records the conventions that AI coding agents and people follow when changing the code.
+Issues and pull requests are welcome, and [CONTRIBUTING.md](https://github.com/x96x64/iClick/blob/main/CONTRIBUTING.md) describes the build, the manual checks and the commit conventions. [AGENTS.md](https://github.com/x96x64/iClick/blob/main/AGENTS.md) records the conventions that AI coding agents and people follow when changing the code. Please follow the [Code of Conduct](https://github.com/x96x64/iClick/blob/main/CODE_OF_CONDUCT.md).
 
 ```bash
 swiftc -O -o iclick iclick.swift
