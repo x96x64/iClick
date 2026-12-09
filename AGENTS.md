@@ -27,6 +27,8 @@ There is no automated test suite. After a change to `iclick.swift`, build it, in
 
 Before committing, pushing or otherwise publishing a change that adds or edits documentation, code comments or commit messages, review the changed text with the humanizer skill and apply its findings. Documentation includes `README.md` and `CHANGELOG.md`, and the bodies of pull requests and release notes. For a commit message, review the body; the subject keeps the Conventional Commits form (`type(scope): subject`, lowercase, imperative, at most 72 characters), and no finding may change that form. Review only the changed prose, comments and commit messages, and leave code and string literals unchanged. Do not apply a finding that would change a fact, a number, a condition or the strength of a claim. When a finding conflicts with another rule in this file, such as ASCII quotes, this file takes precedence. State in the completion report which text the review covered and which findings were not applied, and why.
 
+Give every section of `README.md` at least three lines of body text in GitHub's desktop view.
+
 ## Commit and Pull Request Guidelines
 
 - Use Conventional Commits 1.0: `type(scope): subject`.
