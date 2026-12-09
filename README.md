@@ -86,6 +86,4 @@ iClick makes no network connections and needs no credentials. It runs as a backg
 
 ## License
 
-iClick is released under the MIT License; the full text is in the [LICENSE](https://github.com/x96x64/iClick/blob/main/LICENSE) file. The license applies to the code and the documentation in this repository, and it allows you to use, copy, modify and distribute them, including in commercial work, as long as the copyright notice and the license text are kept.
-
-Copyright is held by the iClick contributors. Contributions are accepted under the same license, as described in [CONTRIBUTING.md](https://github.com/x96x64/iClick/blob/main/CONTRIBUTING.md).
+iClick is licensed under the [MIT License](https://github.com/x96x64/iClick/blob/main/LICENSE). Contributions are accepted under the same license, as described in [CONTRIBUTING.md](https://github.com/x96x64/iClick/blob/main/CONTRIBUTING.md). The license applies to the code and the documentation in this repository, and it allows you to use, copy, modify and distribute them, including in commercial work, as long as the copyright notice and the license text are kept. Copyright is held by the iClick contributors. macOS and the Xcode command line tools belong to Apple and are not covered by this license.
