@@ -76,9 +76,7 @@ There is no automated test suite. After a change, install the agent and click on
 
 ## Versioning and Changelog
 
-The project follows [Semantic Versioning](https://semver.org/spec/v2.0.0.html), so a change in the major version is the only kind that can require you to do something differently. The current version is 1.0.0, and each release is tagged in the repository as `vX.Y.Z`.
-
-Every notable change is recorded in [CHANGELOG.md](https://github.com/x96x64/iClick/blob/main/CHANGELOG.md), in the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format, with the newest release at the top and links that compare each release with the one before it.
+Releases follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html), and each release is an annotated `vX.Y.Z` tag on `main`. The repository has no release workflow, so the maintainer creates each release on the [Releases](https://github.com/x96x64/iClick/releases) page by hand, with the matching section of the changelog as its notes. Only the latest release receives fixes, and every notable change is listed in the [changelog](https://github.com/x96x64/iClick/blob/main/CHANGELOG.md), which follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format. Read it before updating, because it lists any change that affects how the agent is installed or behaves.
 
 ## License
 
