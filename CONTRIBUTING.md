@@ -61,4 +61,7 @@ Before you commit documentation, code comments or commit messages, review the ch
 `AGENTS.md` requires for every change. Once a version is released (tagged), its `CHANGELOG.md` section is never edited
 again; put corrections into the notes of a later version.
 
-Contributions are accepted under the MIT License of the project, which is in `LICENSE`.
+## License
+
+Contributions are accepted under the [MIT License](https://github.com/x96x64/iClick/blob/main/LICENSE) that covers the
+project; by opening a pull request, you agree that your contribution is licensed under it.
