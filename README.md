@@ -78,6 +78,12 @@ There is no automated test suite. After a change, install the agent and click on
 
 Releases follow [Semantic Versioning](https://semver.org/spec/v2.0.0.html), and each release is an annotated `vX.Y.Z` tag on `main`. The repository has no release workflow, so the maintainer creates each release on the [Releases](https://github.com/x96x64/iClick/releases) page by hand, with the matching section of the changelog as its notes. Only the latest release receives fixes, and every notable change is listed in the [changelog](https://github.com/x96x64/iClick/blob/main/CHANGELOG.md), which follows the [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) format. Read it before updating, because it lists any change that affects how the agent is installed or behaves.
 
+## Security
+
+Report vulnerabilities privately through a GitHub security advisory, as described in [SECURITY.md](https://github.com/x96x64/iClick/blob/main/SECURITY.md), and not in a public issue. SECURITY.md also lists the supported versions.
+
+iClick makes no network connections and needs no credentials. It runs as a background agent under your own account, only watches for mouse clicks and draws the ring, and asks for neither Accessibility nor Input Monitoring access. The install script writes only to `~/Library/Application Support/iClick` and `~/Library/LaunchAgents/local.iclick.plist`, and `--uninstall` removes both.
+
 ## License
 
 iClick is released under the MIT License; the full text is in the [LICENSE](https://github.com/x96x64/iClick/blob/main/LICENSE) file. The license applies to the code and the documentation in this repository, and it allows you to use, copy, modify and distribute them, including in commercial work, as long as the copyright notice and the license text are kept.
