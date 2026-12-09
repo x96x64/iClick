@@ -8,8 +8,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ### Added
 
-- A demo GIF at the top of `README.md` that shows the ring after a click in the middle of the desktop, rendered by
-  `scripts/make_demo_gif.swift` from the current wallpaper.
+- A demo GIF at the top of `README.md` that shows the ring after a click in the middle of the desktop, rendered by `scripts/make_demo_gif.swift` from the current wallpaper.
 
 ## [1.0.0] - 2026-11-25
 
