@@ -59,7 +59,8 @@ pushing.
 
 Before you commit documentation, code comments or commit messages, review the changed text with the humanizer skill, as
 `AGENTS.md` requires for every change. Once a version is released (tagged), its `CHANGELOG.md` section is never edited
-again; put corrections into the notes of a later version.
+again, except for whitespace and line-break changes that leave every word unchanged; put corrections into the notes of a
+later version.
 
 ## License
 
