@@ -23,7 +23,7 @@ There is no automated test suite. After a change to `iclick.swift`, build it, in
 - Follow `.editorconfig`: UTF-8, LF line endings and four-space indentation, with two spaces for YAML, JSON, JavaScript and TOML files.
 - Write comments and documentation in clear, formal English with ASCII quotes.
 
-## Change discipline
+## Change Discipline
 
 - Prefer the most conventional, widely used solution for this stack; avoid novel patterns.
 - Keep the diff minimal: change only what the task requires; no drive-by refactors, renames, reformatting or rewrapping.
