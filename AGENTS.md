@@ -23,6 +23,14 @@ There is no automated test suite. After a change to `iclick.swift`, build it, in
 - Follow `.editorconfig`: UTF-8, LF line endings and four-space indentation, with two spaces for YAML, JSON, JavaScript and TOML files.
 - Write comments and documentation in clear, formal English with ASCII quotes.
 
+## Change discipline
+
+- Prefer the most conventional, widely used solution for this stack; avoid novel patterns.
+- Keep the diff minimal: change only what the task requires; no drive-by refactors, renames, reformatting or rewrapping.
+- Match the surrounding code: naming, structure, error handling, comments and idioms of the nearest existing code win over personal preference.
+- When choices conflict, pick the option a maintainer of this repo would most likely pick, and state the trade-off briefly.
+- In Claude Code, review non-trivial changes with `/simplify` before committing.
+
 ## Documentation
 
 Before committing, pushing or otherwise publishing a change that adds or edits documentation, code comments or commit messages, review the changed text with the humanizer skill and apply its findings. Documentation includes `README.md` and `CHANGELOG.md`, and the bodies of pull requests and release notes. For a commit message, review the body; the subject keeps the Conventional Commits form (`type(scope): subject`, lowercase, imperative, at most 72 characters), and no finding may change that form. Review only the changed prose, comments and commit messages, and leave code and string literals unchanged. Do not apply a finding that would change a fact, a number, a condition or the strength of a claim. When a finding conflicts with another rule in this file, such as ASCII quotes, this file takes precedence. State in the completion report which text the review covered and which findings were not applied, and why.
